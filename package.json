@@ -1,0 +1,59 @@
+{
+  "name": "use-clipboard-pro",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A bulletproof React clipboard hook with global history, ARIA support, and iOS fallbacks.",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "scripts": {
+    "build": "unbuild",
+    "dev": "unbuild --stub"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/udhayavirat18/use-clipboard-pro.git"
+  },
+  "keywords": [
+    "react",
+    "clipboard",
+    "hook",
+    "use-clipboard",
+    "copy",
+    "xstate",
+    "history",
+    "a11y",
+    "accessibility",
+    "ios-fallback"
+  ],
+  "author": "UdhayaKumar",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/udhayavirat18/use-clipboard-pro/issues"
+  },
+  "homepage": "https://github.com/udhayavirat18/use-clipboard-pro#readme",
+  "dependencies": {
+    "@xstate/store": "^3.16.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "typescript": "^5.9.3",
+    "unbuild": "^3.6.1"
+  },
+  "peerDependencies": {
+    "react": "^19.2.4"
+  }
+}
