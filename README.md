@@ -1,8 +1,8 @@
 # ✂️ use-clipboard-pro
 
-[![npm version](https://img.shields.io/npm/v/use-clipboard-pro?color=blue)](https://www.npmjs.com/package/use-clipboard-pro)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/use-clipboard-pro)](https://bundlephobia.com/package/use-clipboard-pro)
-[![license](https://img.shields.io/npm/l/use-clipboard-pro)](https://github.com/udhayavirat18/use-clipboard-pro/blob/main/LICENSE)
+[![npm version](https://img.shields.io/npm/v/use-clipboard-pro?color=blue&cacheBust=1)](https://www.npmjs.com/package/use-clipboard-pro)
+[![bundle size](https://img.shields.io/bundlephobia/minzip/use-clipboard-pro?cacheBust=1)](https://bundlephobia.com/package/use-clipboard-pro)
+[![license](https://img.shields.io/npm/l/use-clipboard-pro?cacheBust=1)](https://github.com/udhayavirat18/use-clipboard-pro/blob/main/LICENSE)
 
 A bulletproof React clipboard hook engineered for production. It features global state sync, accessibility (ARIA) announcements, and legacy iOS fallbacks.
 
